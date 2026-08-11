@@ -1,0 +1,112 @@
+{
+  "forestId": "db-databases",
+  "name": "Databases",
+  "description": "Enterprise database engineering across relational, NoSQL and distributed platforms: SQL Server AlwaysOn, PostgreSQL replication, MySQL/MariaDB administration, query performance tuning, MongoDB, Redis, Cassandra, Cosmos DB/DynamoDB, backup and PITR, HA/DR, security and encryption, and migration/upgrade strategy.",
+  "repository": "Enterprise-Data-Platforms",
+  "treeCount": 3,
+  "branchCount": 6,
+  "expectedLeafCount": 12,
+  "levelCounts": {
+    "Advanced": 8,
+    "Expert": 2,
+    "Intermediate": 2
+  },
+  "leaves": [
+    {
+      "id": "db-sqlserver-admin-ha",
+      "name": "SQL Server Administration & AlwaysOn Availability Groups",
+      "level": "Advanced",
+      "tree": "Relational",
+      "branch": "SQL Server & PostgreSQL",
+      "path": "docs/db-tree-relational/db-branch-sqlserver-postgres/db-sqlserver-admin-ha.md"
+    },
+    {
+      "id": "db-postgresql-admin-replication",
+      "name": "PostgreSQL Administration & Streaming Replication",
+      "level": "Advanced",
+      "tree": "Relational",
+      "branch": "SQL Server & PostgreSQL",
+      "path": "docs/db-tree-relational/db-branch-sqlserver-postgres/db-postgresql-admin-replication.md"
+    },
+    {
+      "id": "db-mysql-mariadb-admin",
+      "name": "MySQL / MariaDB Administration & Replication",
+      "level": "Intermediate",
+      "tree": "Relational",
+      "branch": "MySQL/MariaDB & Query Performance",
+      "path": "docs/db-tree-relational/db-branch-mysql-perf/db-mysql-mariadb-admin.md"
+    },
+    {
+      "id": "db-query-performance-tuning",
+      "name": "Query Performance Tuning Across Engines",
+      "level": "Advanced",
+      "tree": "Relational",
+      "branch": "MySQL/MariaDB & Query Performance",
+      "path": "docs/db-tree-relational/db-branch-mysql-perf/db-query-performance-tuning.md"
+    },
+    {
+      "id": "db-mongodb-fundamentals",
+      "name": "MongoDB Data Modeling, Replica Sets & Sharding",
+      "level": "Advanced",
+      "tree": "NoSQL & Distributed",
+      "branch": "Document & Key-Value",
+      "path": "docs/db-tree-nosql/db-branch-document-kv/db-mongodb-fundamentals.md"
+    },
+    {
+      "id": "db-redis-architecture",
+      "name": "Redis Architecture, Persistence & Clustering",
+      "level": "Intermediate",
+      "tree": "NoSQL & Distributed",
+      "branch": "Document & Key-Value",
+      "path": "docs/db-tree-nosql/db-branch-document-kv/db-redis-architecture.md"
+    },
+    {
+      "id": "db-cassandra-distributed",
+      "name": "Cassandra Distributed Architecture & Tunable Consistency",
+      "level": "Expert",
+      "tree": "NoSQL & Distributed",
+      "branch": "Wide-Column & Cloud-Native",
+      "path": "docs/db-tree-nosql/db-branch-widecolumn-cloud/db-cassandra-distributed.md"
+    },
+    {
+      "id": "db-cosmosdb-dynamodb",
+      "name": "Cosmos DB & DynamoDB: Cloud-Native NoSQL",
+      "level": "Advanced",
+      "tree": "NoSQL & Distributed",
+      "branch": "Wide-Column & Cloud-Native",
+      "path": "docs/db-tree-nosql/db-branch-widecolumn-cloud/db-cosmosdb-dynamodb.md"
+    },
+    {
+      "id": "db-backup-recovery-pitr",
+      "name": "Database Backup Strategy & Point-in-Time Recovery",
+      "level": "Advanced",
+      "tree": "Data Operations",
+      "branch": "Backup, Recovery & HA/DR",
+      "path": "docs/db-tree-dataops/db-branch-backup-hadr/db-backup-recovery-pitr.md"
+    },
+    {
+      "id": "db-ha-dr-databases",
+      "name": "High Availability & Disaster Recovery Patterns for Databases",
+      "level": "Expert",
+      "tree": "Data Operations",
+      "branch": "Backup, Recovery & HA/DR",
+      "path": "docs/db-tree-dataops/db-branch-backup-hadr/db-ha-dr-databases.md"
+    },
+    {
+      "id": "db-security-encryption-auditing",
+      "name": "Database Security, Encryption & Auditing",
+      "level": "Advanced",
+      "tree": "Data Operations",
+      "branch": "Security & Migration",
+      "path": "docs/db-tree-dataops/db-branch-security-migration/db-security-encryption-auditing.md"
+    },
+    {
+      "id": "db-migration-upgrades",
+      "name": "Database Migration & Upgrade Strategy",
+      "level": "Advanced",
+      "tree": "Data Operations",
+      "branch": "Security & Migration",
+      "path": "docs/db-tree-dataops/db-branch-security-migration/db-migration-upgrades.md"
+    }
+  ]
+}
